@@ -1,6 +1,16 @@
 {
   "updates": [
     {
+      "version": "1.3.3",
+      "title": "Command every battle",
+      "content": "A big browser refresh on top of the story update.\n\n**Battles**\n- The tactical battle screen now sits inside the game's neon frame with the sector's own sky and fades out sideways, instead of covering the whole window.\n- Your skills sit in one compact row that scrolls sideways (mouse wheel or drag on a computer, swipe on a phone), so the board has room and nothing runs off the bottom.\n\n**Browser fixes**\n- The Build and Fleet grids no longer leave gaps, the six-resource bar fits, and panels stay inside the window frame.\n- Button fonts, map labels and the title screen version number are fixed, and the share cards on the Starmap are corrected.\n- Rewarded-ad buttons are hidden in the browser, where they never worked.\n- On a phone held sideways you now get a rotate prompt.\n\n**Fixes**\n- The daily reward claim restores correctly after a reload.\n- Fixed tabs that failed to open after the last update."
+    },
+    {
+      "version": "1.3.0",
+      "title": "The story arrives",
+      "content": "A full story arc with factions, relics and a hidden Machine. New turn-based grid combat with flanking, plus a first-battle tutorial. Auto explore, daily rewards, convoy traffic and Void raids. Colony buildings now need workers. Full-screen Starmap on phones."
+    },
+    {
       "version": "1.2.9",
       "title": "Tactical battles, storage caps and a shorter start",
       "content": "Tactical battles, tougher expeditions, storage caps and a much shorter start.\n\n**New**\n- **Tactical battles.** When you attack a world you can **Take Command** and fight it yourself, or **Auto-Resolve**. Take Command opens squad-based combat: pick a target, then attack or brace, using kinetic, energy and fire damage against light and heavy armour. A battle log records what happened.\n- **Named elite enemies** can now turn up on expeditions, with a bonus reward for beating them.\n- **Raids, ambushes and repairs.** Hostile contact on the lanes and raids on your home world can now be fought off, and damaged ships are repaired over time.\n- **Storage.** Resources now have storage caps, with new storage buildings (Battery Plant, Mineral Deposit Bank, Credit Treasury, Plasma Containment Vault, Research Archive) to raise them.\n- **Story moments** early on: a drill breach, an offer from the Exchange Guild, and a free survey wing of Scouts.\n- Battle atmosphere: fade-in to the battlefield, combat sound effects and music, and clearer outcome banners.\n\n**A shorter, clearer start**\n- The first tutorial step now needs 6 taps instead of 50, and the first guided build is much quicker.\n- The tutorial now waits until you have answered the analytics banner, so it no longer hides behind it.\n- Early events are gentler for new players, the first reward and early windfalls are explained, and the Research Lab tutorial no longer sends you into grid strain.\n\n**Fixes**\n- Fixed an error when a session ends on older Android versions (Chrome 90 and 91 WebViews).\n- Banners no longer push content down so far that taps land on the wrong node or card.\n- The map hint no longer tells touch players to scroll to zoom."
